@@ -1,0 +1,117 @@
+.problem {
+  background: var(--bg-primary);
+  padding: var(--section-padding);
+}
+
+.problem__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.problem__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.problem__left {
+  max-width: 480px;
+}
+
+.problem__label {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.problem__heading {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 32px;
+}
+
+.problem__text p {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.problem__text em {
+  color: var(--text-primary);
+  font-style: normal;
+}
+
+.problem__right {
+  max-width: 400px;
+}
+
+.problem__pain-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pain-card {
+  padding: 20px;
+  border-radius: var(--radius-md);
+  border-left: 4px solid;
+}
+
+.pain-card--pain {
+  background: var(--bg-card);
+  border-left-color: var(--red);
+}
+
+.pain-card--solution {
+  background: var(--bg-card);
+  border-left-color: var(--accent);
+}
+
+.pain-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pain-card__text {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.pain-card__subtext {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1024px) {
+  .problem__content {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .problem__heading {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .problem {
+    padding: 80px 24px;
+  }
+
+  .problem__heading {
+    font-size: 28px;
+  }
+
+  .problem__text p {
+    font-size: 15px;
+  }
+}

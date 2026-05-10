@@ -1,0 +1,148 @@
+.deployment {
+  background: var(--bg-surface);
+  padding: var(--section-padding);
+}
+
+.deployment__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.deployment__header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.deployment__heading {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.deployment__cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.deployment-card {
+  background: var(--bg-card);
+  border: 2px solid transparent;
+  border-radius: var(--radius-xl);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.deployment-card--aws {
+  border-color: var(--accent);
+}
+
+.deployment-card--selfhosted {
+  border-color: var(--purple);
+}
+
+.deployment-card__header {
+  margin-bottom: 32px;
+}
+
+.deployment-card__badge {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--bg-primary);
+  padding: 4px 12px;
+  border-radius: var(--radius-lg);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.deployment-card__badge--purple {
+  background: var(--purple);
+}
+
+.deployment-card__title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.deployment-card__subtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.deployment-card__features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+  flex: 1;
+}
+
+.deployment-card__feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.deployment-card__cta {
+  background: var(--accent);
+  color: var(--bg-primary);
+  border: 1px solid var(--accent);
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.deployment-card__cta:hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+.deployment-card__cta--ghost {
+  background: transparent;
+  color: var(--purple);
+  border-color: var(--purple);
+}
+
+.deployment-card__cta--ghost:hover {
+  background: var(--purple);
+  color: var(--bg-primary);
+}
+
+@media (max-width: 1024px) {
+  .deployment__cards {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .deployment {
+    padding: 80px 24px;
+  }
+
+  .deployment__heading {
+    font-size: 32px;
+  }
+
+  .deployment-card {
+    padding: 32px;
+  }
+
+  .deployment-card__title {
+    font-size: 20px;
+  }
+
+  .deployment-card__feature {
+    font-size: 13px;
+  }
+}

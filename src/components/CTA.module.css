@@ -1,0 +1,122 @@
+.cta {
+  background: var(--bg-surface);
+  padding: var(--section-padding);
+}
+
+.cta__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.cta__card {
+  background: var(--bg-card);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-xl);
+  padding: 80px 60px;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta__heading {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.cta__text {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta__actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.cta__button {
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta__button--primary {
+  background: var(--accent);
+  color: var(--bg-primary);
+  border: 1px solid var(--accent);
+}
+
+.cta__button--primary:hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+.cta__button--secondary {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.cta__button--secondary:hover {
+  background: var(--accent);
+  color: var(--bg-primary);
+}
+
+.cta__trust-signals {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .cta {
+    padding: 80px 24px;
+  }
+
+  .cta__card {
+    padding: 60px 32px;
+  }
+
+  .cta__heading {
+    font-size: 32px;
+  }
+
+  .cta__text {
+    font-size: 16px;
+  }
+
+  .cta__actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta__button {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .cta__trust-signals {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .cta__trust-signals span:nth-child(even) {
+    display: none;
+  }
+}

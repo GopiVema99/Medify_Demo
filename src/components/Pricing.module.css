@@ -1,0 +1,252 @@
+.pricing {
+  background: var(--bg-surface);
+  padding: var(--section-padding);
+}
+
+.pricing__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.pricing__header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.pricing__heading {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pricing__subheading {
+  font-size: 20px;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.pricing__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.pricing__toggle span {
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.pricing__toggle span.active {
+  color: var(--text-primary);
+}
+
+.pricing__toggleButton {
+  width: 48px;
+  height: 24px;
+  background: var(--border);
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+.pricing__toggleButton.annual {
+  background: var(--accent);
+}
+
+.pricing__toggleSlider {
+  width: 18px;
+  height: 18px;
+  background: var(--text-primary);
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: transform 0.3s ease;
+}
+
+.pricing__toggleButton.annual .pricing__toggleSlider {
+  transform: translateX(24px);
+}
+
+.pricing__discount {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.pricing__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+.pricingCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricingCardPopular {
+  border-color: var(--accent);
+  border-width: 2px;
+}
+
+.pricingCard__badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: var(--bg-primary);
+  padding: 6px 16px;
+  border-radius: var(--radius-lg);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pricingCard__header {
+  margin-bottom: 32px;
+}
+
+.pricingCard__name {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pricingCard__price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.pricingCard__amount {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.pricingCard__period {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.pricingCard__stores {
+  font-size: 14px;
+  color: var(--text-tertiary);
+}
+
+.pricingCard__features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+  flex: 1;
+}
+
+.pricingCard__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.pricingCard__feature svg {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.pricingCard__cta {
+  background: var(--accent);
+  color: var(--bg-primary);
+  border: 1px solid var(--accent);
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pricingCard__cta:hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+.pricingCard__ctaPopular {
+  background: var(--accent);
+  color: var(--bg-primary);
+  font-weight: 700;
+}
+
+.pricingCard__ctaPopular:hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+.pricing__footer {
+  text-align: center;
+}
+
+.pricing__footerText {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .pricing__cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pricingCardPopular {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing {
+    padding: 80px 24px;
+  }
+
+  .pricing__heading {
+    font-size: 32px;
+  }
+
+  .pricing__subheading {
+    font-size: 16px;
+  }
+
+  .pricing__cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .pricingCard {
+    padding: 32px 24px;
+  }
+
+  .pricingCard__name {
+    font-size: 20px;
+  }
+
+  .pricingCard__amount {
+    font-size: 28px;
+  }
+}
